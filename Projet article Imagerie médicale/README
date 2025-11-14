@@ -1,0 +1,13 @@
+Description du projet : 
+
+Dans le cadre de ce projet d’imagerie médicale, j’ai travaillé sur l’article “MedFuncta: A Unified Framework for Learning Efficient Medical Neural Fields” de Friedrich et al. (2025). L’objectif principal était de :
+
+Lire et analyser l’article afin de comprendre les concepts clés et les méthodes proposées.
+
+Réaliser un état de l’art sur les Neural Fields et leurs applications en imagerie médicale.
+
+Comprendre le modèle MedFuncta et son fonctionnement, y compris la structure du réseau, l’optimisation et la représentation des signaux médicaux.
+
+Tester le code fourni sur GitHub pour valider le fonctionnement du modèle et reproduire certains résultats expérimentaux.
+
+Ce travail m’a permis de combiner une approche théorique, via l’analyse bibliographique et la compréhension de l’article, et une approche pratique, en manipulant le code et en explorant l’application des Neural Fields à des signaux médicaux réels.
